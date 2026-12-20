@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <radialGradient id="bgGlow" cx="50%" cy="45%" r="60%">
+      <stop offset="0%" stop-color="#18223c" />
+      <stop offset="60%" stop-color="#0c101d" />
+      <stop offset="100%" stop-color="#05070c" />
+    </radialGradient>
+    <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fff0aa" />
+      <stop offset="35%" stop-color="#d4af37" />
+      <stop offset="70%" stop-color="#aa851d" />
+      <stop offset="100%" stop-color="#6e520d" />
+    </linearGradient>
+    <linearGradient id="arcaneGrad" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#4ea8de" />
+      <stop offset="100%" stop-color="#a06cd5" />
+    </linearGradient>
+    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="8" result="blur" />
+      <feComposite in="SourceGraphic" in2="blur" operator="over" />
+    </filter>
+  </defs>
+
+  <!-- Background -->
+  <rect width="512" height="512" rx="104" fill="url(#bgGlow)" />
+  <rect width="504" height="504" x="4" y="4" rx="100" fill="none" stroke="url(#goldGrad)" stroke-width="6" opacity="0.45" />
+
+  <!-- Gothic Arch Trim -->
+  <path d="M 120 420 L 120 220 C 120 140, 256 90, 256 90 C 256 90, 392 140, 392 220 L 392 420 Z" 
+        fill="none" stroke="url(#goldGrad)" stroke-width="3" opacity="0.3" />
+
+  <!-- Arcane Magic Circle / Sunburst -->
+  <circle cx="256" cy="245" r="145" fill="none" stroke="url(#arcaneGrad)" stroke-width="2" stroke-dasharray="8 6" opacity="0.6" filter="url(#glow)" />
+  <circle cx="256" cy="245" r="120" fill="none" stroke="#d4af37" stroke-width="1.5" opacity="0.35" />
+
+  <!-- Chess King Piece Sculpt -->
+  <!-- Cross -->
+  <path d="M 248 110 L 264 110 L 264 126 L 278 126 L 278 140 L 264 140 L 264 158 L 248 158 L 248 140 L 234 140 L 234 126 L 248 126 Z" 
+        fill="url(#goldGrad)" filter="url(#glow)" />
+
+  <!-- Crown / Head -->
+  <path d="M 200 200 C 205 170, 235 162, 256 162 C 277 162, 307 170, 312 200 C 315 215, 298 222, 256 222 C 214 222, 197 215, 200 200 Z" 
+        fill="url(#goldGrad)" />
+  <circle cx="256" cy="188" r="8" fill="#4ea8de" filter="url(#glow)" />
+
+  <!-- Crown Spikes -->
+  <path d="M 210 196 L 200 174 L 220 185 L 256 168 L 292 185 L 312 174 L 302 196 Z" 
+        fill="url(#goldGrad)" />
+
+  <!-- Pillar Body & Gothic Fluting -->
+  <path d="M 224 224 L 208 335 C 208 348, 220 354, 256 354 C 292 354, 304 348, 304 335 L 288 224 Z" 
+        fill="url(#goldGrad)" />
+  <!-- Center Flute Inset -->
+  <path d="M 248 230 L 243 336 L 256 342 L 269 336 L 264 230 Z" 
+        fill="#0d1424" opacity="0.45" />
+
+  <!-- Stone Base / Pedestal -->
+  <path d="M 180 360 C 180 348, 205 344, 256 344 C 307 344, 332 348, 332 360 L 348 395 C 348 408, 320 416, 256 416 C 192 416, 164 408, 164 395 Z" 
+        fill="url(#goldGrad)" />
+  <!-- Pedestal bottom ring -->
+  <ellipse cx="256" cy="406" rx="90" ry="14" fill="#080c16" opacity="0.6" />
+
+  <!-- Mystical Sparkles -->
+  <polygon points="175,190 180,180 185,190 195,195 185,200 180,210 175,200 165,195" fill="#4ea8de" filter="url(#glow)" opacity="0.8" />
+  <polygon points="325,230 330,222 335,230 343,234 335,238 330,246 325,238 317,234" fill="#f5d76e" filter="url(#glow)" opacity="0.85" />
+</svg>
